@@ -10,12 +10,14 @@ I build web apps for small businesses and internal teams: ordering & POS systems
 
 ### 🚀 Featured Projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| 🏆 [To Do POS](https://github.com/alippps/To-do-POS) · [Live](https://to-do-pos.vercel.app) | Multi-tenant QR ordering & POS for UMKM. Realtime cashier screen, per-outlet data isolation with PostgreSQL Row Level Security, Playwright E2E tests. **1st place, UMKM Goes Digital 2026.** | Next.js 14, Supabase, Tailwind |
-| 🌐 [Portfolio](https://github.com/alippps/Portofolio) · [Live](https://alffar.vercel.app) | Personal site with projects, CV, and a realtime public guestbook. | React, Vite, Supabase |
-| 📅 [MySchedule](https://github.com/alippps/MySchedule) | Installable PWA planner with web push reminders, served by a Cloudflare Worker. | PWA, Cloudflare Workers |
-| ⛰️ [Ekspedisi Nusantara](https://github.com/alippps/ekspedisi-nusantara) | Roblox mountain-expedition game with zones, stamina, and persistent player data. | Luau, Rojo, ProfileStore |
+<p>
+<a href="https://github.com/alippps/To-do-POS"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/todo-pos-dark.svg"><img src="./assets/todo-pos-light.svg" width="415" alt="To Do POS: QR ordering and POS for small food businesses. 1st place, UMKM Goes Digital 2026."></picture></a>
+<a href="https://github.com/alippps/Portofolio"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/portfolio-dark.svg"><img src="./assets/portfolio-light.svg" width="415" alt="Portfolio: projects, CV, and a realtime public guestbook."></picture></a>
+<a href="https://github.com/alippps/MySchedule"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/myschedule-dark.svg"><img src="./assets/myschedule-light.svg" width="415" alt="MySchedule: installable planner with push reminders."></picture></a>
+<a href="https://github.com/alippps/ekspedisi-nusantara"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/ekspedisi-dark.svg"><img src="./assets/ekspedisi-light.svg" width="415" alt="Ekspedisi Nusantara: Roblox mountain expedition game."></picture></a>
+</p>
+
+**Try it live:** [To Do POS](https://to-do-pos.vercel.app) · [Portfolio](https://alffar.vercel.app)
 
 ---
 
@@ -46,6 +48,10 @@ I build web apps for small businesses and internal teams: ordering & POS systems
 
 ### 📫 Let's work together
 
-- 🌐 Portfolio: [alffar.vercel.app](https://alffar.vercel.app)
-- 💼 LinkedIn: [linkedin.com/in/alffar](https://www.linkedin.com/in/alffar/)
-- ✉️ Email: [aliffaehan111@gmail.com](mailto:aliffaehan111@gmail.com)
+Need a landing page, an admin dashboard, or an ordering app for your business? Tell me what you're working on.
+
+<p>
+<a href="mailto:aliffaehan111@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-email-dark.svg"><img src="./assets/contact-email-light.svg" width="275" alt="Email aliffaehan111@gmail.com"></picture></a>
+<a href="https://www.linkedin.com/in/alffar/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-linkedin-dark.svg"><img src="./assets/contact-linkedin-light.svg" width="275" alt="LinkedIn: in/alffar"></picture></a>
+<a href="https://alffar.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/contact-portfolio-dark.svg"><img src="./assets/contact-portfolio-light.svg" width="275" alt="Portfolio: alffar.vercel.app"></picture></a>
+</p>
