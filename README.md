@@ -35,6 +35,15 @@ I build web apps for small businesses and internal teams: ordering & POS systems
 
 ---
 
+### 📊 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg">
+  <img alt="3D contribution graph of the last year, with languages and activity" src="./profile-3d-contrib/profile-green.svg">
+</picture>
+
+---
+
 ### 📫 Let's work together
 
 - 🌐 Portfolio: [alffar.vercel.app](https://alffar.vercel.app)
