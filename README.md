@@ -2,10 +2,20 @@
 
 **Web Developer · Angular & React · Jakarta, Indonesia**
 
-I build web apps for small businesses and internal teams: ordering & POS systems, admin dashboards, and landing pages.
-Software Developer since 2024, currently studying Information Systems.
+I build web apps for small businesses and internal teams: ordering & POS systems, admin dashboards, and landing pages. Software Developer since 2024, currently studying Information Systems.
 
 🟢 **Open for freelance:** landing pages, admin dashboards, and web apps for UMKM.
+
+---
+
+### 🚀 Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| 🏆 [To Do POS](https://github.com/alippps/To-do-POS) · [Live](https://to-do-pos.vercel.app) | Multi-tenant QR ordering & POS for UMKM. Realtime cashier screen, per-outlet data isolation with PostgreSQL Row Level Security, Playwright E2E tests. **1st place, UMKM Goes Digital 2026.** | Next.js 14, Supabase, Tailwind |
+| 🌐 [Portfolio](https://github.com/alippps/Portofolio) · [Live](https://alffar.vercel.app) | Personal site with projects, CV, and a realtime public guestbook. | React, Vite, Supabase |
+| 📅 [MySchedule](https://github.com/alippps/MySchedule) | Installable PWA planner with web push reminders, served by a Cloudflare Worker. | PWA, Cloudflare Workers |
+| ⛰️ [Ekspedisi Nusantara](https://github.com/alippps/ekspedisi-nusantara) | Roblox mountain-expedition game with zones, stamina, and persistent player data. | Luau, Rojo, ProfileStore |
 
 ---
 
@@ -25,19 +35,8 @@ Software Developer since 2024, currently studying Information Systems.
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| 🏆 [**To Do POS**](https://github.com/alippps/To-do-POS) · [Live](https://to-do-pos.vercel.app) | Multi-tenant QR ordering & POS for UMKM. Realtime cashier screen, per-outlet data isolation with PostgreSQL Row Level Security, Playwright E2E tests. **1st place, UMKM Goes Digital 2026.** | Next.js 14, Supabase, Tailwind |
-| 🌐 [**Portfolio**](https://github.com/alippps/Portofolio) · [Live](https://alffar.vercel.app) | Personal site with projects, CV, and a realtime public guestbook. | React, Vite, Supabase |
-| 📅 [**MySchedule**](https://github.com/alippps/MySchedule) | Installable PWA planner with web push reminders, served by a Cloudflare Worker. | PWA, Cloudflare Workers |
-| ⛰️ [**Ekspedisi Nusantara**](https://github.com/alippps/ekspedisi-nusantara) | Roblox mountain-expedition game with zones, stamina, and persistent player data. | Luau, Rojo, ProfileStore |
-
----
-
 ### 📫 Let's work together
 
 - 🌐 Portfolio: [alffar.vercel.app](https://alffar.vercel.app)
-- 💼 LinkedIn: [linkedin.com/in/YOUR-HANDLE]([https://linkedin.com/in/](https://www.linkedin.com/in/alffar/))
-- ✉️ Email: aliffaehan111@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/alffar](https://www.linkedin.com/in/alffar/)
+- ✉️ Email: [aliffaehan111@gmail.com](mailto:aliffaehan111@gmail.com)
