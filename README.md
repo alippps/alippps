@@ -2,7 +2,7 @@
 
 **Web Developer · Angular & React · Jakarta, Indonesia**
 
-I build web apps for small businesses and internal teams: ordering & POS systems, admin dashboards, and landing pages. Software Developer since 2024, currently studying Information Systems.
+I build web apps for small businesses and internal teams: ordering & POS systems, admin dashboards, and landing pages. Software Developer since 2023, currently studying Information Systems.
 
 🟢 **Open for freelance:** landing pages, admin dashboards, and web apps for UMKM.
 
